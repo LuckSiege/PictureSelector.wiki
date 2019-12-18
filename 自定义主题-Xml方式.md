@@ -1,4 +1,4 @@
-### 以下是示例自定义xml主题代码
+### 以下列举了四种基本常用的自定义xml主题
 
     <!--默认样式，注意每一项都不能少-->
     <style name="picture.default.style" parent="Base.Theme.NoActionBar">
