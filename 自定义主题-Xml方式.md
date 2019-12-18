@@ -1,3 +1,5 @@
+### 以下是示例自定义xml主题代码
+
     <!--默认样式，注意每一项都不能少-->
     <style name="picture.default.style" parent="Base.Theme.NoActionBar">
         <!-- Customize your theme here. -->
@@ -50,7 +52,6 @@
         <!--相册文件夹列表选中图标-->
         <item name="picture.folder_checked_dot">@drawable/picture_orange_oval</item>
     </style>
-
 
     <!--仿微信样式，注意每一项都不能少-->
     <style name="picture.WeChat.style" parent="BaseNoActionBarTheme">
