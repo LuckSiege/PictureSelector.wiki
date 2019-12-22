@@ -6,15 +6,20 @@
         .setPictureCropStyle()// 动态自定义裁剪主题 注意：此方法最好不要与.theme();同时存在， 二选一
 	.setPictureWindowAnimationStyle()// 自定义相册启动退出动画
 	.loadImageEngine(GlideEngine.createGlideEngine())// 外部传入图片加载引擎，必传项   参考Demo MainActivity中代码
-	.setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT)// 设置相册Activity方向，不设置默认使用系统
+        .isWithVideoImage(true)// 图片和视频是否可以同选,只在ofAll模式下有效	
+        .setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT)// 设置相册Activity方向，不设置默认使用系统
 	.isOriginalImageControl()// 是否显示原图控制按钮，如果用户勾选了 压缩、裁剪功能将会失效
 	.isWeChatStyle()// 是否开启微信图片选择风格，此开关开启了才可使用微信主题！！！
 	.isAndroidQTransform(false)// 是否需要处理Android Q 拷贝至应用沙盒的操作，只针对compress(false); && 
          enableCrop(false);有效
+        .isMultipleSkipCrop(false)// 多图裁剪时是否支持跳过，默认支持
         .setLanguage(language)// 设置语言，默认中文
  	.maxSelectNum()// 最大图片选择数量 int
  	.minSelectNum()// 最小选择数量 int
+        .minVideoSelectNum(1)// 视频最小选择数量，如果没有单独设置的需求则可以不设置，同用minSelectNum字段
+        .maxVideoSelectNum(1) // 视频最大选择数量，如果没有单独设置的需求则可以不设置，同用maxSelectNum字段
 	.imageSpanCount(4)// 每行显示个数 int
+        .isReturnEmpty(false)// 未选择数据时点击按钮是否可以返回
 	.isNotPreviewDownload(true)// 预览图片长按是否可以下载
 	.queryMaxFileSize(10)// 只查多少M以内的图片、视频、音频  单位M
 	.querySpecifiedFormatSuffix(PictureMimeType.ofPNG())// 查询指定后缀格式资源
