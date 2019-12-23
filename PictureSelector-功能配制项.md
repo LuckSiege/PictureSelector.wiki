@@ -3,7 +3,7 @@
  	.openGallery()//全部.PictureMimeType.ofAll()、图片.ofImage()、视频.ofVideo()、音频.ofAudio()
  	.theme()//主题样式(不设置为默认样式) 也可参考demo values/styles下 例如：R.style.picture.white.style
 	.setPictureStyle()// 动态自定义相册主题  注意：此方法最好不要与.theme();同时存在， 二选一
-        .setPictureCropStyle()// 动态自定义裁剪主题 注意：此方法最好不要与.theme();同时存在， 二选一
+        .setPictureCropStyle()// 动态自定义裁剪主题
 	.setPictureWindowAnimationStyle()// 自定义相册启动退出动画
 	.loadImageEngine(GlideEngine.createGlideEngine())// 外部传入图片加载引擎，必传项   参考Demo MainActivity中代码
         .isWithVideoImage(true)// 图片和视频是否可以同选,只在ofAll模式下有效	
