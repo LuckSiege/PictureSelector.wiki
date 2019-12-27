@@ -46,6 +46,28 @@ mPictureParameterStyle.pictureExternalPreviewDeleteStyle = R.drawable.picture_ic
 // 外部预览界面是否显示删除按钮
 mPictureParameterStyle.pictureExternalPreviewGonePreviewDelete = true;
 
+// 以下设置如果用不上则不要设置，使用默认即可
+// 自定义相册右侧文本内容设置
+mPictureParameterStyle.pictureRightDefaultText = "";
+// 自定义相册未完成文本内容
+mPictureParameterStyle.pictureUnCompleteText = "";
+// 自定义相册完成文本内容
+mPictureParameterStyle.pictureCompleteText = "";
+// 自定义相册列表不可预览文字
+mPictureParameterStyle.pictureUnPreviewText = "";
+// 自定义相册列表预览文字
+mPictureParameterStyle.picturePreviewText = "";
+// 自定义相册标题字体大小
+mPictureParameterStyle.pictureTitleTextSize = 18;
+// 自定义相册右侧文字大小
+mPictureParameterStyle.pictureRightTextSize = 14;
+// 自定义相册预览文字大小
+mPictureParameterStyle.picturePreviewTextSize = 14;
+// 自定义相册完成文字大小
+mPictureParameterStyle.pictureCompleteTextSize = 14;
+// 自定义原图文字大小
+mPictureParameterStyle.pictureOriginalTextSize = 14;
+
 // 裁剪主题
 PictureCropParameterStyle mCropParameterStyle = new PictureCropParameterStyle(
     ContextCompat.getColor(MainActivity.this, R.color.app_color_grey),
