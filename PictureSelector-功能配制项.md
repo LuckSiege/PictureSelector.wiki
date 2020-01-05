@@ -7,6 +7,7 @@
 	.setPictureWindowAnimationStyle()// 自定义相册启动退出动画
 	.loadImageEngine(GlideEngine.createGlideEngine())// 外部传入图片加载引擎，必传项   参考Demo MainActivity中代码
         .isWithVideoImage(true)// 图片和视频是否可以同选,只在ofAll模式下有效	
+        .isUseCustomCamera(false)// 是否使用自定义相机
         .setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT)// 设置相册Activity方向，不设置默认使用系统
 	.isOriginalImageControl()// 是否显示原图控制按钮，如果用户勾选了 压缩、裁剪功能将会失效
 	.isWeChatStyle()// 是否开启微信图片选择风格，此开关开启了才可使用微信主题！！！
