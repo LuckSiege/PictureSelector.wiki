@@ -13,7 +13,9 @@
 	.isWeChatStyle()// 是否开启微信图片选择风格，此开关开启了才可使用微信主题！！！
 	.isAndroidQTransform(false)// 是否需要处理Android Q 拷贝至应用沙盒的操作，只针对compress(false); && 
          enableCrop(false);有效
+        .bindCustomPlayVideoCallback(callback)// 自定义播放回调控制，用户可以使用自己的视频播放界面
         .isMultipleSkipCrop(false)// 多图裁剪时是否支持跳过，默认支持
+        .isMultipleRecyclerAnimation(false)// 多图裁剪底部列表显示动画效果
         .setLanguage(language)// 设置语言，默认中文
  	.maxSelectNum()// 最大图片选择数量 int
  	.minSelectNum()// 最小选择数量 int
@@ -63,7 +65,7 @@
         .cutOutQuality(90)// 裁剪输出质量 默认100
  	.minimumCompressSize(100)// 小于100kb的图片不压缩 
  	.synOrAsy(true)//同步true或异步false 压缩 默认同步
- 	.cropWH()// 裁剪后图片输出宽高，设置如果大于图片本身宽高则无效 int 
+        .cropImageWideHigh()// 裁剪宽高比，设置如果大于图片本身宽高则无效
  	.rotateEnabled() // 裁剪是否可旋转图片 true or false
  	.scaleEnabled()// 裁剪是否可放大缩小图片 true or false
  	.videoQuality()// 视频录制质量 0 or 1 int
@@ -71,5 +73,6 @@
         .videoMinSecond(10)// 显示多少秒以内的视频or音频也可适用 int 
 	.recordVideoSecond()//视频秒数录制 默认60s int
 	.isDragFrame(false)// 是否可拖动裁剪框(固定)
- 	.forResult(PictureConfig.CHOOSE_REQUEST);//结果回调onActivityResult code     
+ 	.forResult(PictureConfig.CHOOSE_REQUEST);//结果回调onActivityResult code 
+        //.forResult(OnResultCallbackListener listener);//Callback回调方式
 ```
