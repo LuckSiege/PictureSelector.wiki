@@ -1,3 +1,4 @@
+##### 以下只是列举所有功能配制项，如果你用不上的可以不使用，可以在快捷调用的基础上按自己需求配制其他功能项。
 ```sh
  PictureSelector.create(this)
  	.openGallery()//全部.PictureMimeType.ofAll()、图片.ofImage()、视频.ofVideo()、音频.ofAudio()
