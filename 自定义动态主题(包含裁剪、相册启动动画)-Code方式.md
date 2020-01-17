@@ -51,6 +51,8 @@ mPictureParameterStyle.pictureExternalPreviewGonePreviewDelete = true;
 mPictureParameterStyle.pictureRightDefaultText = "";
 // 自定义相册未完成文本内容
 mPictureParameterStyle.pictureUnCompleteText = "";
+// 完成文案是否采用(%1$d/%2$d)的字符串，只允许两个占位符哟
+mPictureParameterStyle.isCompleteReplaceNum = true;
 // 自定义相册完成文本内容
 mPictureParameterStyle.pictureCompleteText = "";
 // 自定义相册列表不可预览文字
