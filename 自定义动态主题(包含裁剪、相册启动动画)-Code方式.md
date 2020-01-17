@@ -45,6 +45,10 @@ mPictureParameterStyle.picturePreviewBottomBgColor = ContextCompat.getColor(this
 mPictureParameterStyle.pictureExternalPreviewDeleteStyle = R.drawable.picture_icon_delete;
 // 外部预览界面是否显示删除按钮
 mPictureParameterStyle.pictureExternalPreviewGonePreviewDelete = true;
+// 相册右侧按钮背景样式,只针对isWeChatStyle 为true时有效果
+mPictureParameterStyle.pictureUnCompleteBackgroundStyle = R.drawable.picture_send_button_default_bg;
+// 相册右侧按钮可点击背景样式,只针对isWeChatStyle 为true时有效果
+mPictureParameterStyle.pictureCompleteBackgroundStyle = R.drawable.picture_send_button_bg;
 
 // 以下设置如果用不上则不要设置，使用默认即可
 // 自定义相册右侧文本内容设置
