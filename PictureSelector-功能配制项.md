@@ -15,6 +15,7 @@
 	.isAndroidQTransform(false)// 是否需要处理Android Q 拷贝至应用沙盒的操作，只针对compress(false); && 
          enableCrop(false);有效
         .bindCustomPlayVideoCallback(callback)// 自定义播放回调控制，用户可以使用自己的视频播放界面
+        .bindPictureSelectorInterfaceListener(interfaceListener)// 提供给用户的一些额外的自定义操作回调
         .isMultipleSkipCrop(false)// 多图裁剪时是否支持跳过，默认支持
         .isMultipleRecyclerAnimation(false)// 多图裁剪底部列表显示动画效果
         .setLanguage(language)// 设置语言，默认中文
@@ -27,6 +28,7 @@
 	.isNotPreviewDownload(true)// 预览图片长按是否可以下载
 	.queryMaxFileSize(10)// 只查多少M以内的图片、视频、音频  单位M
 	.querySpecifiedFormatSuffix(PictureMimeType.ofPNG())// 查询指定后缀格式资源
+        .setOutputCameraPath()// 自定义相机输出目录，只针对Android Q以下，例如 Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DCIM) +  File.separator + "Camera" + File.separator;
 	.cameraFileName("test.png") // 重命名拍照文件名、注意这个只在使用相机时可以使用
         .renameCompressFile("test.png")// 重命名压缩文件名、 注意这个不要重复，只适用于单张图压缩使用
         .renameCropFileName("test.png")// 重命名裁剪文件名、 注意这个不要重复，只适用于单张图裁剪使用
