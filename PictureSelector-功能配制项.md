@@ -7,6 +7,7 @@
         .setPictureCropStyle()// 动态自定义裁剪主题
 	.setPictureWindowAnimationStyle()// 自定义相册启动退出动画
 	.loadImageEngine(GlideEngine.createGlideEngine())// 外部传入图片加载引擎，必传项   参考Demo MainActivity中代码
+        .loadCacheResourcesCallback()// 获取图片加载框架资源缓存   
         .isWithVideoImage(true)// 图片和视频是否可以同选,只在ofAll模式下有效	
         .isUseCustomCamera(false)// 是否使用自定义相机，5.0以下请不要使用，可能会出现兼容性问题
         .setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT)// 设置相册Activity方向，不设置默认使用系统
