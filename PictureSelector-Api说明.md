@@ -6,7 +6,7 @@
    .theme()// xml样式配制 R.style.picture_default_style、picture_WeChat_style or 更多参考Demo
    .loadImageEngine()// 图片加载引擎 需要 implements ImageEngine接口
    .selectionMode()//单选or多选 PictureConfig.SINGLE PictureConfig.MULTIPLE
-   .isPageStrategy()//开启分页模式，默认开启 另提供两个参数；pageSize每页总数；isFilterInvalidFile是否过滤损坏图片
+   .isPageStrategy()//开启分页模式，默认开启另提供两个参数；pageSize每页总数；isFilterInvalidFile是否过滤损坏图片
    .isSingleDirectReturn()//PictureConfig.SINGLE模式下是否直接返回
    .isWeChatStyle()//开启R.style.picture_WeChat_style样式
    .setPictureStyle()//动态自定义相册主题
@@ -14,7 +14,7 @@
    .setPictureWindowAnimationStyle()//相册启动退出动画
    .isCamera()//列表是否显示拍照按钮
    .isZoomAnim()//图片选择缩放效果
-   .imageFormat()//拍照保存图片格式后缀,默认jpeg, PictureMimeType.PNG，Android Q使用PictureMimeType.PNG_Q
+   .imageFormat()//拍照图片格式后缀,默认jpeg, PictureMimeType.PNG，Android Q使用PictureMimeType.PNG_Q
    .maxSelectNum()//最大选择数量,默认9张
    .minSelectNum()// 最小选择数量
    .maxVideoSelectNum()//视频最大选择数量
