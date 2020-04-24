@@ -27,6 +27,8 @@ mPictureParameterStyle.pictureTitleTextColor = ContextCompat.getColor(this, R.co
 mPictureParameterStyle.pictureCancelTextColor = ContextCompat.getColor(this, R.color.picture_color_white);
 // 相册列表勾选图片样式
 mPictureParameterStyle.pictureCheckedStyle = R.drawable.picture_checkbox_selector;
+// 选择相册目录背景样式
+mPictureParameterStyle.pictureAlbumStyle = R.drawable.picture_new_item_select_bg;
 // 相册列表底部背景色
 mPictureParameterStyle.pictureBottomBgColor = ContextCompat.getColor(this, R.color.picture_color_fa);
 // 已选数量圆点背景样式
