@@ -1,4 +1,4 @@
-##### 以下只是列举所有功能配制项，如果你用不上的可以不配制，可以在[快捷调用](https://github.com/LuckSiege/PictureSelector#%E5%90%AF%E5%8A%A8%E7%9B%B8%E5%86%8C)的基础上按自己需求配制其他功能项。
+##### 以下只是列举所有功能配制项，如果你用不上的可以不配制，可以在[快捷调用](https://github.com/LuckSiege/PictureSelector/blob/master/README_CN.md#%E5%90%AF%E5%8A%A8%E7%9B%B8%E5%86%8C)的基础上按自己需求配制其他功能项。
 ```sh
  PictureSelector.create(this)
    .openGallery()//相册 媒体类型 PictureMimeType.ofAll()、ofImage()、ofVideo()、ofAudio()
