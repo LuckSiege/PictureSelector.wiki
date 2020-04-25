@@ -1,4 +1,4 @@
- @Override
+    @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
         if (resultCode == RESULT_OK) {
@@ -25,10 +25,9 @@
         }
     }
 
-
-  .forResult(new OnResultCallbackListener() {
-       @Override
-       public void onResult(List<LocalMedia> result) {
+    .forResult(new OnResultCallbackListener() {
+        @Override
+        public void onResult(List<LocalMedia> result) {
              // Selection Result Callback
              selectList = PictureSelector.obtainMultipleResult(data);
              // LocalMedia Returns Five Paths
