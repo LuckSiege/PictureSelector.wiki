@@ -65,7 +65,7 @@
    .setRequestedOrientation()// Screen rotation direction ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED ...
    .isOriginalImageControl()// Turn on the original option
    .bindCustomPlayVideoCallback()// Custom video playback interface
-   .bindPictureSelectorInterfaceListener()//额外提供的自定义回调接口，具体参考内部方法实现
+   .bindPictureSelectorInterfaceListener()// Additional custom callback interface, specific reference internal method implementation
    .cameraFileName()// Customize the file name of the photo album, and if the photo is taken within the album, the current timestamp will be automatically spelled internally to prevent duplication
    .renameCompressFile()// Custom compressed file name, in the case of multiple compression will automatically spell the current timestamp to prevent duplication
    .renameCropFileName()// Custom crop file name, in case of multiple clipping, internal will automatically spell the current timestamp to prevent duplication
