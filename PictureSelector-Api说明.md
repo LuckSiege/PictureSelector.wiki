@@ -66,7 +66,7 @@
    .setRequestedOrientation()//屏幕旋转方向 ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED ...
    .isOriginalImageControl()//开启原图选项
    .bindCustomPlayVideoCallback()//自定义视频播放拦截
-   .bindPictureSelectorInterfaceListener()//额外提供的自定义回调接口，具体参考内部方法实现
+   .bindCustomCameraInterfaceListener()//自定义拍照回调接口
    .cameraFileName()//自定义拍照文件名，如果是相册内拍照则内部会自动拼上当前时间戳防止重复
    .renameCompressFile()//自定义压缩文件名，多张压缩情况下内部会自动拼上当前时间戳防止重复
    .renameCropFileName()//自定义裁剪文件名，多张裁剪情况下内部会自动拼上当前时间戳防止重复
