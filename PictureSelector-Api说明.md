@@ -67,6 +67,7 @@
    .isOriginalImageControl()//开启原图选项
    .bindCustomPlayVideoCallback()//自定义视频播放拦截
    .bindCustomCameraInterfaceListener()//自定义拍照回调接口
+   .bindCustomPreviewCallback()// 自定义图片预览回调接口
    .cameraFileName()//自定义拍照文件名，如果是相册内拍照则内部会自动拼上当前时间戳防止重复
    .renameCompressFile()//自定义压缩文件名，多张压缩情况下内部会自动拼上当前时间戳防止重复
    .renameCropFileName()//自定义裁剪文件名，多张裁剪情况下内部会自动拼上当前时间戳防止重复
