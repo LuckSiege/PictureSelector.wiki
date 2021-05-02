@@ -25,6 +25,9 @@
    .openClickSound()//是否开启点击声音
    .selectionMedia()//是否传入已选图片
    .recordVideoSecond()//录制视频秒数 默认60s
+   .filterMinFileSize() // 过滤最小的文件 
+   .filterMaxFileSize() // 过滤最大的文件
+   .queryMimeTypeConditions(PictureMimeType.ofJPEG()) // 只查询什么类型的文件
    .previewEggs()//预览图片时是否增强左右滑动图片体验
    .cropCompressQuality()// 注：已废弃 改用cutOutQuality()
    .isGif()//是否显示gif
