@@ -24,6 +24,9 @@
    .openClickSound()// Whether to open click sound
    .selectionMedia()// Whether to pass in the selected image
    .recordVideoSecond()// The default number of video seconds is 60s
+   .filterMinFileSize() // Filters the smallest files 
+   .filterMaxFileSize() // Filter the largest files
+   .queryMimeTypeConditions(PictureMimeType.ofJPEG()) // Queries only for files of the specified MimeType type
    .previewEggs()// Preview the image to enhance the left and right slide image experience
    .cropCompressQuality()// Out of date use .cutOutQuality()
    .isGif()// Whether to display GIF
