@@ -4,7 +4,8 @@
    .openGallery()//相册 媒体类型 PictureMimeType.ofAll()、ofImage()、ofVideo()、ofAudio()
  //.openCamera()//单独使用相机 媒体类型 PictureMimeType.ofImage()、ofVideo()
    .theme()// xml样式配制 R.style.picture_default_style、picture_WeChat_style or 更多参考Demo
-   .loadImageEngine()// 图片加载引擎 需要 implements ImageEngine接口
+   .imageEngine()// 图片加载引擎 需要 implements ImageEngine接口
+   .compressEngine() // 自定义图片压缩引擎
    .selectionMode()//单选or多选 PictureConfig.SINGLE PictureConfig.MULTIPLE
    .isPageStrategy()//开启分页模式，默认开启另提供两个参数；pageSize每页总数；isFilterInvalidFile是否过滤损坏图片
    .isSingleDirectReturn()//PictureConfig.SINGLE模式下是否直接返回
