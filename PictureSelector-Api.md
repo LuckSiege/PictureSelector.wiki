@@ -3,7 +3,7 @@
    .openGallery()// Album Media Type PictureMimeType.ofAll()、ofImage()、ofVideo()、ofAudio()
  //.openCamera()// Camera Album Media Type PictureMimeType.ofImage()、ofVideo()
    .theme()// Xml Style R.style.picture_default_style、picture_WeChat_style or More Reference Demo
-   .loadImageEngine()// Image loading engine Need to be implements ImageEngine 
+   .imageEngine()// Image loading engine Need to be implements ImageEngine 
    .selectionMode()// Single or MultiSelect Mode PictureConfig.SINGLE PictureConfig.MULTIPLE
    .isPageStrategy()// Turn on paging mode and provide two additional parameters by default. Total number of pages per page; Does isFilterInvalidFile filter corrupted images
    .isSingleDirectReturn()// Whether to return directly from PictureConfig.SINGLE Mode
@@ -29,6 +29,7 @@
    .queryMimeTypeConditions(PictureMimeType.ofJPEG()) // Queries only for files of the specified MimeType type
    .previewEggs()// Preview the image to enhance the left and right slide image experience
    .cropCompressQuality()// Out of date use .cutOutQuality()
+   .compressEngine()// custom image compress engine
    .isGif()// Whether to display GIF
    .previewImage()// Whether to preview the picture or not
    .previewVideo()// Whether to preview the video or not
