@@ -53,6 +53,7 @@
    .hideBottomControls()//显示底部uCrop工具栏
    .basicUCropConfig()//对外提供ucrop所有的配制项
    .compress()//是否压缩
+   .compressEngine()// 自定义压缩引擎
    .compressFocusAlpha()//压缩后是否保持图片的透明通道
    .minimumCompressSize()// 小于多少kb的图片不压缩
    .videoQuality()//视频录制质量 0 or 1
