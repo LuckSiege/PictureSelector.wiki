@@ -1,3 +1,5 @@
+##### LocalMedia对象中包含6种路径，具体说明如下；
+
 ```sh
 
 getPath(); 原图路径；指从MediaStore查询返回的路径； Android 10以下版本返回的绝对路径；10及以上版本返回content://类型；
