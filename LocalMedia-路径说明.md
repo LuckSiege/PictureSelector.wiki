@@ -4,7 +4,7 @@ getPath(); 原图路径；指从MediaStore查询返回的路径； Android 10以
 
 getRealPath(); 绝对路径；包括Android 10版本；但在Android 10及以上版本且开启了沙盒机制则不能直接使用(无权限访问)；
 
-getOriginalPath(); 原图路径；api .isOriginalImageControl();为true时返回；不区分Android版本 都是返回绝对路径；
+getOriginalPath(); 原图路径；api .isOriginalImageControl();为true时返回；不区分Android版本 都是返回可用的绝对路径；
 
 getCompressPath(); 压缩路径；api .isCompress();为true时返回；
 
