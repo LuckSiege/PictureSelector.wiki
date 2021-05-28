@@ -10,6 +10,6 @@ getCompressPath(); 压缩路径；api .isCompress();为true时返回；
 
 getCutPath(); 裁剪路径；api .isEnableCrop();为true时返回；
 
-getAndroidQToPath(); Android 10特有路径；api .isAndroidQTransform();为true且Android 10及以上版本时返回；
+getAndroidQToPath(); Android 10及以上版本特有路径；api .isAndroidQTransform();为true时返回；
 
 ```
