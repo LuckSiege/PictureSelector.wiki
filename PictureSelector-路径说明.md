@@ -14,6 +14,8 @@ getCutPath(); 裁剪路径；isEnableCrop(true);时返回；
 
 getAndroidQToPath(); Android 10及以上版本特有路径；isAndroidQTransform(true);时返回；
 
+......
+
 以上为6种路径的详细说明；具体使用哪一种根据用户的PictureSelector配制和业务场景来~
 
 ```
