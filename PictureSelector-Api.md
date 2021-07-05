@@ -13,7 +13,10 @@
    .setPictureWindowAnimationStyle()// The album launches and exits the animation
    .isCamera()// Whether the list shows the photo button
    .isZoomAnim()// Select the zoom effect for the image
-   .imageFormat()// Photo photo format suffix, default jpeg, PictureMimeType.PNG，Android Q To PictureMimeType.PNG_Q
+   .imageFormat()// Photo photo format suffix, default jpeg, PictureMimeType.PNG，Android Q To PictureMimeType.PNG_Q  
+   .setCameraImageFormat(PictureMimeType.JPEG)// camera output image format
+   .setCameraVideoFormat(PictureMimeType.MP4)// camera output video format
+   .setCameraAudioFormat(PictureMimeType.AMR)// audio output format
    .maxSelectNum()// Maximum number of options, 9 by default
    .minSelectNum()// Minimum number of choices
    .maxVideoSelectNum()// Maximum number of video options
