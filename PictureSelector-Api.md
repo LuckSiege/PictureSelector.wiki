@@ -42,7 +42,9 @@
    .cropImageWideHigh()// Crop the aspect ratio. The setting is invalid if it is larger than the image itself
    .withAspectRatio()// Crop aspect
    .cutOutQuality()// Crop output quality defaults to 100
-   .freeStyleCropEnabled()// Crop dragged
+   .freeStyleCropEnabled()// Crop drag
+   .freeStyleCropMode(OverlayView.DEFAULT_FREESTYLE_CROP_MODE)// Crop drag mode
+   .isCropDragSmoothToCenter(true)// Crop drag image auto follow the center
    .circleDimmedLayer()// Whether to turn on circle crop
    .setCircleDimmedColor()// Sets the color value of the circular clipping background
    .setCircleDimmedBorderColor()// Sets the color value of the circle clipping border
