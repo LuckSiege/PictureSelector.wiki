@@ -16,6 +16,9 @@
    .isCamera()//列表是否显示拍照按钮
    .isZoomAnim()//图片选择缩放效果
    .imageFormat()//拍照图片格式后缀,默认jpeg, PictureMimeType.PNG，Android Q使用PictureMimeType.PNG_Q
+   .setCameraImageFormat(PictureMimeType.JPEG)// 相机图片格式后缀,默认.jpeg
+   .setCameraVideoFormat(PictureMimeType.MP4)// 相机视频格式后缀,默认.mp4
+   .setCameraAudioFormat(PictureMimeType.AMR)// 录音音频格式后缀,默认.amr
    .maxSelectNum()//最大选择数量,默认9张
    .minSelectNum()// 最小选择数量
    .maxVideoSelectNum()//视频最大选择数量
@@ -41,6 +44,8 @@
    .withAspectRatio()//裁剪比例
    .cutOutQuality()// 裁剪输出质量 默认100
    .freeStyleCropEnabled()//裁剪框是否可拖拽
+   .freeStyleCropMode(OverlayView.DEFAULT_FREESTYLE_CROP_MODE)// 裁剪框拖动模式
+   .isCropDragSmoothToCenter(true)// 裁剪框拖动时图片自动跟随居中
    .circleDimmedLayer()// 是否开启圆形裁剪
    .setCircleDimmedColor()//设置圆形裁剪背景色值
    .setCircleDimmedBorderColor()//设置圆形裁剪边框色值
