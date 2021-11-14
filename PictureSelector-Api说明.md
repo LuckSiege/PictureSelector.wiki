@@ -90,5 +90,7 @@
    .isAutomaticTitleRecyclerTop()//图片列表超过一屏连续点击顶部标题栏快速回滚至顶部
    .loadCacheResourcesCallback()//获取ImageEngine缓存图片，参考Demo
    .setOutputCameraPath()// 自定义相机输出目录只针对Android Q以下版本，具体参考Demo
+   .setQuerySandboxDirectory()// 查询自定义相机输出目录,正常情况下跟.setOutputCameraPath()方法配套使用
+   .isGetOnlySandboxDirectory(false) // 是否只显示某个目录下的资源；需与setQuerySandboxDirectory相对应
    .forResult();//结果回调分两种方式onActivityResult()和OnResultCallbackListener方式
 ```
