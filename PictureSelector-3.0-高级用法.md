@@ -1,28 +1,40 @@
-##### LocalMedia对象中包含6种路径，具体说明如下:
-	getPath(); 指从MediaStore查询返回的路径；SDK_INT >=29 返回content://类型；其他情况返回绝对路径。
+ 
 	
-	getRealPath(); 绝对路径；SDK_INT >=29且处于沙盒环境下直接使用会报FileNotFoundException异常；
-	
-	getOriginalPath(); 原图路径；isOriginalImageControl(true);
-	且勾选了原图选项时返回；但SDK_INT >=29且未实现.setSandboxFileEngine();
-	直接使用会报FileNotFoundException异常；
-	
-	getCompressPath(); 压缩路径；实现了setCompressEngine();时返回；
-	
-	getCutPath(); 裁剪或编辑路径；实现了setCropEngine();或setEditMediaInterceptListener();时返回；
-	
-	getSandboxPath(); SDK_INT >=29且实现了.setSandboxFileEngine();返回；
-	
-	getAvailablePath(); SDK_INT为任意版本都返回直接可用地址，但如果你需要具体业务场景下的地址，请参考如上几种路径；
-	
-##### 如何设置主题 ？
-	1、设置.setSelectorUIStyle(); 通过PictureSelectorStyle类改变主题风格；详情请参阅文档
+##### 如果设置主题？
 
-	2、实现.setInjectLayoutResourceListener();接口，
-	通过重载Layout布局文件修改样式；注意需要保持原有布局架构，View和id不能更改和删除。
+1、通过.setSelectorUIStyle();  详情参阅[文档](https://github.com/LuckSiege/PictureSelector/wiki/PictureSelector-3.0-LocalMedia%E8%AF%B4%E6%98%8E)
 
-##### PictureSelector 支持的api功能有哪些 ？
-	详情请参阅文档
+2、重载Layout布局文件修改主题
+	
+	.setInjectLayoutResourceListener(new OnInjectLayoutResourceListener() {
+	     @Override
+	     public int getLayoutResourceId(Context context, int resourceSource) {
+	          switch (resourceSource) {
+	                case InjectResourceSource.MAIN_SELECTOR_LAYOUT_RESOURCE:
+	                    return R.layout.ps_custom_fragment_selector;
+	                case InjectResourceSource.PREVIEW_LAYOUT_RESOURCE:
+	                    return R.layout.ps_custom_fragment_preview;
+	                case InjectResourceSource.MAIN_ITEM_IMAGE_LAYOUT_RESOURCE:
+	                    return R.layout.ps_custom_item_grid_image;
+	                case InjectResourceSource.MAIN_ITEM_VIDEO_LAYOUT_RESOURCE:
+	                    return R.layout.ps_custom_item_grid_video;
+	                case InjectResourceSource.MAIN_ITEM_AUDIO_LAYOUT_RESOURCE:
+	                    return R.layout.ps_custom_item_grid_audio;
+	                case InjectResourceSource.ALBUM_ITEM_LAYOUT_RESOURCE:
+	                    return R.layout.ps_custom_album_folder_item;
+	                case InjectResourceSource.PREVIEW_ITEM_IMAGE_LAYOUT_RESOURCE:
+	                    return R.layout.ps_custom_preview_image;
+	                case InjectResourceSource.PREVIEW_ITEM_VIDEO_LAYOUT_RESOURCE:
+	                    return R.layout.ps_custom_preview_video;
+	                case InjectResourceSource.PREVIEW_GALLERY_ITEM_LAYOUT_RESOURCE:
+	                    return R.layout.ps_custom_preview_gallery_item;
+	                default:
+	                    return 0;
+	            }
+	     }
+	 });
+ 
+
 
 ##### 沙盒环境下如何获取外部资源的File文件 ？
 	SDK_INT >=29时无法直接获取到可用的外部资源的File文件，
