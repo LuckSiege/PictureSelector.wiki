@@ -4,7 +4,7 @@
 	        @Override
 	        public void onStartCrop(Fragment fragment, LocalMedia currentLocalMedia, ArrayList<LocalMedia> dataSource, int requestCode) {
 	        // 注意* 如果你实现自己的裁剪库，需要在Activity的.setResult(); 
-	        // Intent中需要给MediaStore.EXTRA_OUTPUT，塞入裁剪后的路径；如果有额外数据也可以通过CustomField.EXTRA_CUSTOM_EXTRA_DATA字段存入；
+	        // Intent中需要给MediaStore.EXTRA_OUTPUT，塞入裁剪后的路径；如果有额外数据也可以通过CustomIntentKey.EXTRA_CUSTOM_EXTRA_DATA字段存入；
 	        
 	        // 1、构造可用的裁剪数据源
 	        String currentCropPath = currentLocalMedia.getAvailablePath();
