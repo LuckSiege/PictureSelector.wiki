@@ -1,4 +1,4 @@
-以下以CameraX为例，详情请参阅[文档](https://github.com/LuckSiege/PictureSelector/wiki/PictureSelector-3.0-SimpleCameraX-api-%E8%AF%B4%E6%98%8E%EF%BC%9F)
+以下以SimpleCameraX为例，详情请参阅[文档](https://github.com/LuckSiege/PictureSelector/wiki/PictureSelector-3.0-SimpleCameraX-api-%E8%AF%B4%E6%98%8E%EF%BC%9F)
 
 	.setCameraInterceptListener(new OnCameraInterceptListener() {
 	      @Override
