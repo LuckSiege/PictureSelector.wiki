@@ -1,5 +1,16 @@
 以下以SimpleCameraX为例，详情请参阅[文档](https://github.com/LuckSiege/PictureSelector/wiki/PictureSelector-3.0-SimpleCameraX-api-%E8%AF%B4%E6%98%8E%EF%BC%9F)
 
+1、Application实现接口CameraXConfig.Provider
+
+     @NonNull
+     @Override
+     public CameraXConfig getCameraXConfig() {
+        return CameraXConfig.Builder.fromConfig(Camera2Config.defaultConfig())
+                .setMinimumLoggingLevel(Log.ERROR).build();
+     }
+
+2、
+
 	.setCameraInterceptListener(new OnCameraInterceptListener() {
 	      @Override
 	      public void openCamera(Fragment fragment, PictureSelectionConfig config, int cameraMode, int requestCode) {
