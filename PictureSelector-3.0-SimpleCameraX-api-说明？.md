@@ -1,4 +1,6 @@
-	.setImageEngine(); 图片预览引擎
+1、setImageEngine 请参考[GlideEngine](https://github.com/LuckSiege/PictureSelector/blob/version_component/app/src/main/java/com/luck/pictureselector/GlideEngine.java)
+	
+        .setImageEngine(); 图片预览引擎
 	.setCameraMode(); 相机模式，拍照或录像
 	.setVideoFrameRate(); 视频帧率，越高视频体积越大
 	.setVideoBitRate(); 视频bit率，越大视频体积越大
