@@ -2,9 +2,9 @@
 	
 ##### 如果设置主题？
 
-1、通过.setSelectorUIStyle();  详情参阅[文档](https://github.com/LuckSiege/PictureSelector/wiki/PictureSelector-3.0-LocalMedia%E8%AF%B4%E6%98%8E)
+1、通过.setSelectorUIStyle();  详情参阅[文档](https://github.com/LuckSiege/PictureSelector/wiki/PictureSelector-3.0-%E4%B8%BB%E9%A2%98api%E8%AF%B4%E6%98%8E)
 
-2、重载Layout布局文件修改主题
+2、通过重载Layout布局文件修改主题
 	
 	.setInjectLayoutResourceListener(new OnInjectLayoutResourceListener() {
 	     @Override
@@ -253,19 +253,19 @@
 
          @Override
          public void loadOnlyInAppDirAllMediaData(Context context, OnQueryAlbumListener<LocalMediaFolder> query) {
-				// 1、只加载指定目录下的资源
+		// 1、只加载指定目录下的资源
              	// 2、通过query.onComplete(); 返回结果  
          }
 
          @Override
          public void loadFirstPageMediaData(Context context, long bucketId, int page, int pageSize, OnQueryDataResultListener<LocalMedia> query) {
-				// 1、如果是分页模式，加载第一页数据
-				// 2、通过query.onComplete(); 返回结果  
+		// 1、如果是分页模式，加载第一页数据
+		// 2、通过query.onComplete(); 返回结果  
          }
 
          @Override
          public void loadMoreMediaData(Context context, long bucketId, int page, int limit, int pageSize, OnQueryDataResultListener<LocalMedia> query) {
-         		// 1、如果是分页模式，加载第page页数据
-				// 2、通过query.onComplete(); 返回结果 
+         	// 1、如果是分页模式，加载第page页数据
+		// 2、通过query.onComplete(); 返回结果 
          }
        });
