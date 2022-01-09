@@ -9,7 +9,7 @@
                 .setMinimumLoggingLevel(Log.ERROR).build();
      }
 
-2、
+2、实现.setCameraInterceptListener();方法
 
 	.setCameraInterceptListener(new OnCameraInterceptListener() {
 	      @Override
