@@ -1,0 +1,121 @@
+	
+	setStatusBarColor 状态栏背景色
+	setNavigationBarColor 导航栏的颜色
+	setStatusBarFontColor 状态栏字体颜色
+	isSelectNumberStyle  是否显示选择数量排号模式
+	isPreviewSelectNumberStyle 预览页勾选样式是否使用数量类型
+	isCompleteSelectRelativeTop 完成按钮从底部放在右上角
+	isPreviewSelectRelativeBottom 预览页选择按钮从顶部放在右下角
+	isPreviewDisplaySelectGallery 预览页是否显示选择画廊
+	setPreviewSelectMarginRight 预览页选择按钮MarginRight
+	setPreviewSelectText 预览页选择按钮文本
+	setPreviewSelectTextSize 预览页选择按钮字体大小
+	setPreviewSelectTextColor 预览页选择按钮字体颜色
+	setSelectBackground  勾选样式
+	setPreviewSelectBackground  预览页勾选样式
+	setSelectNormalText 底部默认选择文本
+	setSelectNormalTextSize 底部默认选择文本字体大小
+	setSelectNormalTextColor 底部默认选择文本字体色值
+	setSelectNormalBackgroundResources 选择默认背景
+	setSelectText 底部选择文本
+	setSelectTextSize 底部选择文本字体大小
+	setSelectTextColor 底部选择文本字体色值
+	setSelectBackgroundResources 选择背景
+	isAdapterItemIncludeEdge RecyclerView item间隙
+	setAdapterItemSpacingSize RecyclerView item间隙
+	setAdapterSelectTextSize  勾选样式字体大小
+	setAdapterSelectTextColor  勾选样式字体色值
+	setAdapterSelectStyleGravity 勾选样式位置
+	setAdapterSelectClickArea  勾选点击区域
+	setAdapterDurationDrawableLeft 资源类型标志
+	setAdapterDurationTextSize 时长文字字体大小
+	setAdapterDurationTextColor 时长文字颜色
+	setAdapterDurationBackgroundResources 时长文字阴影背景
+	setAdapterDurationGravity 时长文字背景
+	setAdapterCameraBackgroundColor 拍照按钮背景色
+	setAdapterCameraDrawableTop  拍照按钮图标
+	setAdapterCameraText 拍照按钮文本
+	setAdapterCameraTextColor 拍照按钮文本字体色值
+	setAdapterCameraTextSize  拍照按钮文本字体大小
+	setAdapterTagBackgroundResources 资源图标识的背景
+	setAdapterTagTextSize 资源标识的字体大小
+	setAdapterTagTextColor 资源标识的字体色值
+	setAdapterTagGravity 资源标识的位置
+	setAdapterImageEditorResources 图片被编辑标识
+	setAdapterImageEditorGravity 图片被编辑标识位置
+	setMainListBackgroundColor 列表背景色
+	setAdapterPreviewGalleryFrameResource 预览页画廊边框样式
+	setAdapterPreviewGalleryBackgroundResource 预览页画廊背景色
+	setAdapterPreviewGalleryItemSize 预览页画廊item大小
+	
+	
+	isHideTitleBar 是否隐藏标题栏
+	setTitleLeftBackResource 标题栏左边关闭样式
+	setPreviewTitleLeftBackResource 预览标题栏左边关闭样式
+	setTitleDefaultText 标题栏默认文案
+	setTitleTextSize 标题栏字体大小
+	setTitleTextColor 标题栏字体色值
+	setTitleBackgroundColor 标题栏背景
+	setPreviewTitleBackgroundColor 预览标题栏背景
+	setTitleBarHeight 标题栏高度	
+	isAlbumTitleRelativeLeft 标题栏位置居左
+	setTitleAlbumBackgroundResource 标题栏专辑背景
+	setTitleDrawableRightResource 标题栏右边向上图标
+	setTitleCancelBackgroundResource 取消按钮背景
+	setTitleCancelText 取消按钮文本
+	setTitleCancelTextSize 取消按钮字体大小
+	setTitleCancelTextColor 取消按钮字体色值
+	setPreviewDeleteBackgroundResource  预览里的删除按钮
+	isHideCancelButton 是否隐藏取消按钮
+
+
+
+	setBottomNarBarBackgroundColor 底部NarBar背景色
+	setBottomPreviewNarBarBackgroundColor 底部预览页NarBar背景色
+	setBottomNarBarHeight 底部NarBar高度
+	setBottomPreviewText  底部预览文本
+	setBottomPreviewSelectText  选中底部预览文本
+	setBottomPreviewTextSize  底部预览文本字体大小
+	setBottomPreviewNormalTextColor 底部预览文本正常字体色值
+	setBottomPreviewSelectTextColor 底部预览文本选中字体色值
+	setBottomEditorText 底部编辑文字
+	setBottomEditorTextSize 底部编辑文字大小
+	setBottomEditorTextColor 底部编辑文字色值
+	setBottomOriginalDrawableLeft 底部原图文字DrawableLeft
+	setBottomOriginalText 底部原图文字
+	setBottomOriginalTextSize 底部原图文字大小
+	setBottomOriginalTextColor 底部原图文字色值
+	setBottomSelectNumResources 已选数量背景样式
+	setBottomSelectNumTextSize 已选数量文字大小
+	setBottomSelectNumTextColor 已选数量文字颜色
+	isCompleteCountTips 是否显示已选数量圆点提醒
+	
+	
+	setAlbumAdapterItemBackground  专辑列表item背景色值
+	setAlbumAdapterItemSelectStyle 专辑列表选中样式
+	setAlbumAdapterItemTitleSize	 专辑名称字体大小
+	setAlbumAdapterItemTitleColor  专辑名称字体色值
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
