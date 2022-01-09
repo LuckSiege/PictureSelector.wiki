@@ -13,7 +13,7 @@
 
 	.setCameraInterceptListener(new OnCameraInterceptListener() {
 	      @Override
-	      public void openCamera(Fragment fragment, PictureSelectionConfig config, int cameraMode, int requestCode) {
+	      public void openCamera(Fragment fragment, int cameraMode, int requestCode) {
 	       // 注意* 如果你实现自己的拍照库，需要在Activity的.setResult(); 给Intent MediaStore.EXTRA_OUTPUT 保存拍照后的路径；
 	       
 	       if (cameraMode == SelectMimeType.ofAudio()) {
