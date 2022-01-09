@@ -1,3 +1,5 @@
+以下以CameraX为例
+
 	.setCameraInterceptListener(new OnCameraInterceptListener() {
 	      @Override
 	      public void openCamera(Fragment fragment, PictureSelectionConfig config, int cameraMode, int requestCode) {
