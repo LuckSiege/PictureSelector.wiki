@@ -1,4 +1,4 @@
-以下以CameraX为例
+以下以CameraX为例，详情请参阅[文档]()
 
 	.setCameraInterceptListener(new OnCameraInterceptListener() {
 	      @Override
