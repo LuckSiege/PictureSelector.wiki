@@ -1,4 +1,4 @@
-一、部分华为Android 10以上机型出现图片加载不出来，或者一直loading黑屏问题，经验证是系统兼容性问题；
+一、部分华为Android 10以上机型出现图片加载不出来或者一直loading黑屏问题，经验证是系统兼容性问题；
 
    1.当频繁调用context.getContentResolver().openInputStream();方法时可能会造成io线程阻塞问题；
 
