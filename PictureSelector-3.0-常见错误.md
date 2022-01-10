@@ -2,7 +2,12 @@
 
    1.当频繁调用context.getContentResolver().openInputStream();方法时可能会造成io线程阻塞问题；
 
-   2.现提供的解决方案是回退targetSdkVersion=28; 或者targetSdkVersion=29且在AndroidManifest.xml设置(requestLegacyExternalStorage=true)
+   2.现提供的解决方案；
+
+   （1）设置 targetSdkVersion=28; 
+
+   （2）设置 targetSdkVersion=29且在AndroidManifest.xml application标签下requestLegacyExternalStorage=true,这个属性的作
+用是跳过沙盒机制
 
 二、 ImageEngine java.lang.NullPointerException 异常
 
