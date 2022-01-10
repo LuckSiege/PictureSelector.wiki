@@ -43,7 +43,7 @@
 
                         @Override
                         public void onSuccess(int index, File compressFile) {
-                     		// 压缩完构造LocalMedia对象
+                     	    // 压缩完构造LocalMedia对象
                             LocalMedia media = list.get(index);
                             if (compressFile.exists() && !TextUtils.isEmpty(compressFile.getAbsolutePath())) {
                                 media.setCompressed(true);
