@@ -1,4 +1,4 @@
-*注意：重载布局id和View不可删除
+*注意：重载布局id和View不可删除和更改
 
     .setInjectLayoutResourceListener(new OnInjectLayoutResourceListener() {
 	     @Override
