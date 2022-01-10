@@ -7,7 +7,7 @@
 二、 ImageEngine java.lang.NullPointerException 异常
 
 	java.lang.NullPointerException: imageEngine is null,Please implement ImageEngine
-解决方案 需要给PictureSelector .setImageEngine图片引擎，具体参考demo GlideEngine类
+解决方案 需要给PictureSelector .setImageEngine图片引擎，具体参考demo [GlideEngine](https://github.com/LuckSiege/PictureSelector/blob/version_component/app/src/main/java/com/luck/pictureselector/GlideEngine.java)
 	
 
 三、集成lStar not found.异常，原因是androidx.core:core引入版本时内部使用了.+号；默认会下载最新版本库导致不兼容；
