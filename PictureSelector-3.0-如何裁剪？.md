@@ -1,4 +1,4 @@
-事多请查阅[uCrop](https://github.com/Yalantis/uCrop)
+更多请查阅[uCrop](https://github.com/Yalantis/uCrop)
 
 	setImageEngine(); 图片加载引擎
 	setCropOutputPathDir(); 自定义裁剪输出路径
