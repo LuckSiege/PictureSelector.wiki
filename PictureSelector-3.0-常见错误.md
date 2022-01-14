@@ -9,13 +9,15 @@
    （2）设置 targetSdkVersion=29且在AndroidManifest.xml application标签下requestLegacyExternalStorage=true,这个属性的作
 用是跳过沙盒机制
 
-二、 ImageEngine java.lang.NullPointerException 异常
+二、PictureSelector兼容了Android最新版本特性，所以用的一些Android系统库版本比较高有些用户本地使用的环境比较老可能会有相应报错，可根据错误提示在网络上搜索相关解决方案
+
+三、 ImageEngine java.lang.NullPointerException 异常
 
 	java.lang.NullPointerException: imageEngine is null,Please implement ImageEngine
 解决方案 需要给PictureSelector .setImageEngine图片引擎，具体参考demo [GlideEngine](https://github.com/LuckSiege/PictureSelector/blob/version_component/app/src/main/java/com/luck/pictureselector/GlideEngine.java)
 	
 
-三、集成lStar not found.异常，原因是androidx.core:core引入版本时内部使用了.+号；默认会下载最新版本库导致不兼容；
+四、集成lStar not found.异常，原因是androidx.core:core引入版本时内部使用了.+号；默认会下载最新版本库导致不兼容；
 	
 	res/values/values.xml:105:5-114:25: AAPT: error: resource android:attr/lStar not found.
 
@@ -48,7 +50,7 @@ Android 11手机拍照或录像没反应问题；再AndroidManifest.xml下添加
     </queries>
 
 
-四、Invoke-customs are only supported starting with Android O (--min-api 26) 错误
+五、Invoke-customs are only supported starting with Android O (--min-api 26) 错误
 
 解决方案在app/build.gradle添加如下代码：
 
@@ -59,7 +61,7 @@ Android 11手机拍照或录像没反应问题；再AndroidManifest.xml下添加
 
 
 
-五、裁剪 java.lang.IllegalStateException: This Activity already has an action bar supplied by the window decor. Do not request 
+六、裁剪 java.lang.IllegalStateException: This Activity already has an action bar supplied by the window decor. Do not request 
 Window.FEATURE_SUPPORT_ACTION_BAR and set windowActionBar to false in your theme to use a Toolbar instead.
 
 1.在主应用的styles文件中添加去掉ActionBar的theme
