@@ -1,5 +1,7 @@
 以UCrop裁剪编辑为例：
 
+onActivityResult Intent 支持的扩展字段 [CustomIntentKey](https://github.com/LuckSiege/PictureSelector/wiki/CustomIntentKey-%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AD%97%E6%AE%B5)
+
 	.setEditMediaInterceptListener(new OnMediaEditInterceptListener() {
 	       @Override
 	       public void onStartMediaEdit(Fragment fragment, LocalMedia currentLocalMedia, int requestCode) {
