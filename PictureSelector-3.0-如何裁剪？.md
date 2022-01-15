@@ -7,7 +7,8 @@
 	isUseCustomLoaderBitmap(); 是否使用自定义加载裁剪资源
 	isCropDragSmoothToCenter(); 图片是否跟随裁剪框居中
 	isForbidCropGifWebp(); 是否禁止裁剪gif和webp
-	
+
+onActivityResult Intent 支持的扩展字段 [CustomIntentKey](https://github.com/LuckSiege/PictureSelector/wiki/CustomIntentKey-%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AD%97%E6%AE%B5)
 	
 以UCrop裁剪为例：
 
@@ -16,7 +17,7 @@
 	        public void onStartCrop(Fragment fragment, LocalMedia currentLocalMedia, ArrayList<LocalMedia> dataSource, int requestCode) {
 	        // 注意* 如果你实现自己的裁剪库，需要在Activity的.setResult(); 
 	        // Intent中需要给MediaStore.EXTRA_OUTPUT，塞入裁剪后的路径；如果有额外数据也可以通过CustomIntentKey.EXTRA_CUSTOM_EXTRA_DATA字段存入；
-	        
+	      
 	        // 1、构造可用的裁剪数据源
 	        String currentCropPath = currentLocalMedia.getAvailablePath();
             Uri inputUri;
