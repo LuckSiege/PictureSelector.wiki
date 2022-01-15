@@ -79,4 +79,5 @@ Window.FEATURE_SUPPORT_ACTION_BAR and set windowActionBar to false in your theme
 
 六、LocalMedia对象没有返回宽高或视频宽高相反问题？
 
-这个问题是因为MediaStore查询出来时并未返回宽高，解决方案可以在具体用的时候通过Glide等图片加载库去获取一下
+   (1) 通过MediaUtils.getVideoSize(); 重新获取一下，内部返回的是调整过的宽高
+   (2) 通过Glide等加载工具去重新获取宽高
