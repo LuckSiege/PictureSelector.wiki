@@ -1,4 +1,4 @@
-更多请查阅[uCrop](https://github.com/Yalantis/uCrop)
+更多请查阅 [uCrop](https://github.com/Yalantis/uCrop)
 
 	setImageEngine(); 图片加载引擎
 	setCropOutputPathDir(); 自定义裁剪输出路径
@@ -9,6 +9,8 @@
 	isUseCustomLoaderBitmap(); 是否使用自定义加载裁剪资源
 	isCropDragSmoothToCenter(); 图片是否跟随裁剪框居中
 	isForbidCropGifWebp(); 是否禁止裁剪gif和webp
+
+
 
 onActivityResult Intent 支持的扩展字段 [CustomIntentKey](https://github.com/LuckSiege/PictureSelector/wiki/CustomIntentKey-%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AD%97%E6%AE%B5)
 	
@@ -46,3 +48,42 @@ onActivityResult Intent 支持的扩展字段 [CustomIntentKey](https://github.c
             uCrop.start(fragment.getActivity(), fragment, requestCode);                      
 	        }
 		});
+
+
+setImageEngine(); 引擎
+
+    .setImageEngine(new UCropImageEngine() {
+                @Override
+                public void loadImage(Context context, String url, ImageView imageView) {
+                    if (!ImageLoaderUtils.assertValidRequest(context)) {
+                        return;
+                    }
+                    Glide.with(context).load(url).into(imageView);
+                }
+
+                @Override
+                public void loadImage(Context context, Uri url, int maxWidth, int maxHeight, OnCallbackListener<Bitmap> call) {
+                    if (!ImageLoaderUtils.assertValidRequest(context)) {
+                        return;
+                    }
+                    Glide.with(context).asBitmap().override(maxWidth, maxHeight).load(url).into(new CustomTarget<Bitmap>() {
+                        @Override
+                        public void onResourceReady(@NonNull Bitmap resource, @Nullable Transition<? super Bitmap> transition) {
+                            if (call != null) {
+                                call.onCall(resource);
+                            }
+                        }
+
+                        @Override
+                        public void onLoadFailed(@Nullable Drawable errorDrawable) {
+                            if (call != null) {
+                                call.onCall(null);
+                            }
+                        }
+
+                        @Override
+                        public void onLoadCleared(@Nullable Drawable placeholder) {
+                        }
+                    });
+                }
+            });
