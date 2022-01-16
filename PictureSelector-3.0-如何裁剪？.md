@@ -3,6 +3,7 @@
 	setImageEngine(); 图片加载引擎
 	setCropOutputPathDir(); 自定义裁剪输出路径
 	setCropOutputFileName(); 自定义裁剪输出文件名
+	setMultipleCropAspectRatio(); 多图裁剪时每张对应的裁剪比例
 	isForbidSkipMultipleCrop(); 多图裁剪时是否支持跳过
 	isUseCustomLoaderBitmap(); 是否使用自定义加载裁剪资源
 	isCropDragSmoothToCenter(); 图片是否跟随裁剪框居中
