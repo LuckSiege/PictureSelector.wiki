@@ -3,12 +3,13 @@
 	setImageEngine(); 图片加载引擎
 	setCropOutputPathDir(); 自定义裁剪输出路径
 	setCropOutputFileName(); 自定义裁剪输出文件名
-	isUseCustomLoaderBitmap(); uCrop使用自定义加载裁剪Bitmap
 	setMultipleCropAspectRatio(); 多图裁剪时每张对应的裁剪比例
+	isUseCustomLoaderBitmap(); uCrop使用自定义加载裁剪Bitmap
 	isForbidSkipMultipleCrop(); 多图裁剪时是否支持跳过
 	isUseCustomLoaderBitmap(); 是否使用自定义加载裁剪资源
 	isCropDragSmoothToCenter(); 图片是否跟随裁剪框居中
 	isForbidCropGifWebp(); 是否禁止裁剪gif和webp
+	isDarkStatusBarBlack();状态栏字体颜色是否黑色模式
 
 
 
