@@ -1,5 +1,3 @@
- 
-	
 	.setSelectorUIStyle(); 设置相册主题
 	.setLanguage(); 设置相册语言
 	.setImageEngine(); 设置相册图片加载引擎
@@ -51,7 +49,7 @@
 	.isMaxSelectEnabledMask(); 达到最大选择数是否开启禁选蒙层
 	.isSyncCover(); isPageModel模式下是否强制同步封面，默认false
 	.isAutomaticTitleRecyclerTop(); 点击相册标题是否快速回到第一项
-        .isFastSlidingSelect(); 快速滑动选择
+	.isFastSlidingSelect(); 快速滑动选择
 	.isDirectReturnSingle(); 单选时是否立即返回
 	.setCameraImageFormat(); 拍照图片输出格式
 	.setCameraImageFormatForQ(); 拍照图片输出格式，Android Q以上 
@@ -69,9 +67,4 @@
 	.setSelectMaxFileSize(); 最大可选文件大小
 	.setSelectMinFileSize(); 最小可选文件大小
 	.setQueryOnlyMimeType(); 查询指定文件类型
-	
-	
-	
-	
-	
-	
+   
