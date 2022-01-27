@@ -67,4 +67,4 @@
 	.setSelectMaxFileSize(); 最大可选文件大小
 	.setSelectMinFileSize(); 最小可选文件大小
 	.setQueryOnlyMimeType(); 查询指定文件类型
-   
+	.setSkipCropMimeType(); 跳过不需要裁剪的类型
