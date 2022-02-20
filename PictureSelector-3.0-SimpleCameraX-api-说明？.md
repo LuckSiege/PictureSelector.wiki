@@ -4,6 +4,7 @@
              Glide.with(context).load(url).into(imageView);
          }
     });
+
 	.setCameraMode(); 相机模式，拍照或录像
 	.setVideoFrameRate(); 视频帧率，越高视频体积越大
 	.setVideoBitRate(); 视频bit率，越大视频体积越大
@@ -18,3 +19,5 @@
 	.setCameraVideoFormatForQ(); Android Q 以上 视频输出类型
 	.setCaptureLoadingColor(); 拍照或录像loading色值
 	.isDisplayRecordChangeTime(); 是否显示录制时间
+	.isManualFocusCameraPreview(); 可点击聚焦
+	.isZoomCameraPreview(); 相机可手势缩放
