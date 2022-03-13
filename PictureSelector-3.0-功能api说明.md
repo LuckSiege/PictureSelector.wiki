@@ -10,6 +10,7 @@
 	.setEditMediaInterceptListener(); 拦截资源编辑事件，实现自定义编辑
 	.setPermissionsInterceptListener(); 拦截相册权限处理事件，实现自定义权限
 	.setSelectLimitTipsListener();拦截选择限制事件，可实现自定义提示
+	.setSelectFilterListener();拦截不支持的选择项
 	.isCameraForegroundService(); 拍照时是否开启一个前台服务 
 	.setRequestedOrientation(); 设置屏幕旋转方向
 	.setSelectedData(); 相册已选数据
@@ -36,7 +37,7 @@
 	.isPreviewFullScreenMode(); 预览点击全屏效果
 	.isEmptyResultReturn(); 支持未选择返回
 	.isWithSelectVideoImage(); 是否支持视频图片同选
-	.isZoomAnim(); 选择缩放效果
+	.isSelectZoomAnim(); 选择缩略图缩放效果
 	.isOpenClickSound(); 是否开启点击音效
 	.isCameraAroundState(); 是否开启前置摄像头；系统相机 只支持部分机型
 	.isCameraRotateImage(); 拍照是否纠正旋转图片
