@@ -77,8 +77,10 @@ Window.FEATURE_SUPPORT_ACTION_BAR and set windowActionBar to false in your theme
 	    android:name="com.yalantis.ucrop.UCropActivity"
 	    android:theme="@style/AppTheme.NoActionBar" />
 
-六、LocalMedia对象没有返回宽高或视频宽高相反问题？
+六、预览网络视频提示权限错误问题？
 
-   (1) 通过MediaUtils.getVideoSize(); 重新获取一下，内部返回的是调整过的宽高
-
-   (2) 通过Glide等加载工具去重新获取宽高
+   AndroidManifest.xml
+```sh
+android:usesCleartextTraffic="true"
+```
+ 
