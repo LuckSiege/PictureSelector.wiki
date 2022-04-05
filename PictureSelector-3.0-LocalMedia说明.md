@@ -12,5 +12,9 @@
 	getCutPath(); 裁剪或编辑路径；实现了setCropEngine();或setEditMediaInterceptListener();时返回；
 	
 	getSandboxPath(); SDK_INT >=29且实现了.setSandboxFileEngine();返回；
+
+        getVideoThumbnailPath(); 视频缩略图，需要实现setVideoThumbnailListener接口
+
+        getWatermarkPath(); 水印地址，需要实现setAddBitmapWatermarkListener接口
 	
 	getAvailablePath(); SDK_INT为任意版本都返回直接可用地址，但如果你需要具体业务场景下的地址，请参考如上几种路径；
