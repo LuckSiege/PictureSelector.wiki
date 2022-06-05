@@ -11,7 +11,7 @@ ofAudio模式或使用CameraX录视频(用于麦克风收集声音信息)需要�
 ```
 
 ```sh
-isOpenClickSound(true);或者使用仿微信样式时需要使用些权限
+使用仿微信样式时需要使用此权限，用于预览页长按拖拽震动提醒
 
 <uses-permission android:name="android.permission.VIBRATE" />
 ```
