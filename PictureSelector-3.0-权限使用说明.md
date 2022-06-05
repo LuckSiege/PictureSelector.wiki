@@ -5,7 +5,7 @@ isCameraForegroundService(true);的时候需要使用此权限，拍照开启一
 ```
 
 ```sh
-ofAudio模式或使用CameraX录视频需要使用此权限
+ofAudio模式或使用CameraX录视频(用于麦克风收集声音信息)需要使用此权限
 
 <uses-permission android:name="android.permission.RECORD_AUDIO" />
 ```
