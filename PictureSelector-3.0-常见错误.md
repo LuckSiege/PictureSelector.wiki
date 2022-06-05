@@ -83,4 +83,14 @@ Window.FEATURE_SUPPORT_ACTION_BAR and set windowActionBar to false in your theme
 ```sh
 android:usesCleartextTraffic="true"
 ```
+
+七、获取资源图片宽高或为0的情况？
+
+1.有部分图片从MediaStore查询出来宽高就为0，可能是本地图库里并没有存储到宽高信息；可以再使用时根据如下方法重新获取:
+
+```sh
+MediaUtils.getImageSize
+MediaUtils.getVideoSize
+```
+
  
