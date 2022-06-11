@@ -6,11 +6,13 @@
 	.setSandboxFileEngine(); 设置相册沙盒目录拷贝引擎
 	.setOriginalFileEngine(); 设置相册图片原图处理引擎
 	.setExtendLoaderEngine(); 设置相册数据源加载引擎
+	.setLoaderFactoryEngine(); 设置自定义相册数据源加载器
 	.setCameraInterceptListener(); 拦截相机事件，实现自定义相机
 	.setEditMediaInterceptListener(); 拦截资源编辑事件，实现自定义编辑
 	.setPermissionsInterceptListener(); 拦截相册权限处理事件，实现自定义权限
-	.setSelectLimitTipsListener();拦截选择限制事件，可实现自定义提示
-	.setSelectFilterListener();拦截不支持的选择项
+	.setSelectLimitTipsListener(); 拦截选择限制事件，可实现自定义提示
+	.setSelectFilterListener(); 拦截不支持的选择项
+	.setAttachViewLifecycle(); 监听选择器页面生命周期
 	.isCameraForegroundService(); 拍照时是否开启一个前台服务 
 	.setRequestedOrientation(); 设置屏幕旋转方向
 	.setSelectedData(); 相册已选数据
@@ -50,6 +52,9 @@
 	.isMaxSelectEnabledMask(); 达到最大选择数是否开启禁选蒙层
 	.isSyncCover(); isPageModel模式下是否强制同步封面，默认false
 	.isAutomaticTitleRecyclerTop(); 点击相册标题是否快速回到第一项
+	.isAutoVideoPlay(); 预览视频是否自动播放
+	.isLoopAutoVideoPlay(); 预览视频是否循环播放
+	.isFilterSizeDuration(); 是否过滤图片或音视频大小时长为0的资源
 	.isFastSlidingSelect(); 快速滑动选择
 	.isDirectReturnSingle(); 单选时是否立即返回
 	.setCameraImageFormat(); 拍照图片输出格式
