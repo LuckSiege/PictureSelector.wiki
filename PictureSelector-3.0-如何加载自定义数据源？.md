@@ -6,7 +6,7 @@ v3.10.2版本，请使用如下方式
                return new IBridgeMediaLoader() {
                       @Override
                       public String getAlbumFirstCover(long bucketId) {
-                                        return null;
+                         return null;
                       }
 
                       @Override
@@ -26,17 +26,17 @@ v3.10.2版本，请使用如下方式
 
                       @Override
                       protected String getSelection() {
-                                return null;
+                         return null;
                       }
 
                       @Override
                       protected String[] getSelectionArgs() {
-                                return new String[0];
+                         return new String[0];
                       }
 
                       @Override
                       protected String getSortOrder() {
-                                return null;
+                         return null;
                       }
                     };
                   }
