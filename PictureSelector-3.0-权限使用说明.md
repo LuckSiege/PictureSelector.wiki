@@ -17,7 +17,7 @@ ofAudio模式或使用CameraX录视频(用于麦克风收集声音信息)需要�
 ```
 
 ```sh
-Android 12上如果未开启读写权限时，需要用到此权限跳转至系统设置界面
+Android 12版本且(3.10.3版本)开启isAllFilesAccessOf11(true)，需要用到此权限跳转至系统设置界面
 
 <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
 ```
