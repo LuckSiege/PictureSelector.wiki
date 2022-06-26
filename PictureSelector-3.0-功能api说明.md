@@ -13,6 +13,9 @@
 	.setSelectLimitTipsListener(); 拦截选择限制事件，可实现自定义提示
 	.setSelectFilterListener(); 拦截不支持的选择项
 	.setAttachViewLifecycle(); 监听选择器页面生命周期
+	.setGridItemSelectAnimListener(); 设置Item列表选中/取消动画
+	.setSelectAnimListener(); 设置选中Item动画
+	.setInjectActivityPreviewFragment(); 自定义外部预览
 	.isCameraForegroundService(); 拍照时是否开启一个前台服务 
 	.setRequestedOrientation(); 设置屏幕旋转方向
 	.setSelectedData(); 相册已选数据
@@ -74,3 +77,7 @@
 	.setSelectMinFileSize(); 最小可选文件大小
 	.setQueryOnlyMimeType(); 查询指定文件类型
 	.setSkipCropMimeType(); 跳过不需要裁剪的类型
+	.setMagicalEffectInterpolator(); 设置预览缩放模式插值器效果
+	.isPageSyncAlbumCount(); 分页模式下设置过滤条件后是否同步专辑下资源的数量
+	.isAllFilesAccessOf11(); Android 11下未申请权限时，进入系统设置所有权限界面
+	.isFilterSizeDuration(); 过滤视频小于1秒和文件小于1kb
