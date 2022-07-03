@@ -3,6 +3,7 @@
 	.setImageEngine(); 设置相册图片加载引擎
 	.setCompressEngine(); 设置相册压缩引擎
 	.setCropEngine(); 设置相册裁剪引擎
+	.setVideoPlayerEngine(); 创建自定义播放器
 	.setSandboxFileEngine(); 设置相册沙盒目录拷贝引擎
 	.setOriginalFileEngine(); 设置相册图片原图处理引擎
 	.setExtendLoaderEngine(); 设置相册数据源加载引擎
@@ -35,6 +36,7 @@
 	.setSelectMaxDurationSecond(); 选择最大时长视频或音频
 	.setSelectMinDurationSecond(); 选择最小时长视频或音频
 	.setVideoQuality(); 系统相机录制视频质量
+	.isVideoPauseResumePlay(); 视频支持暂停与播放
 	.isQuickCapture(); 使用系统摄像机录制后，是否支持使用系统播放器立即播放视频
 	.isPreviewAudio(); 是否支持音频预览
 	.isPreviewImage(); 是否支持预览图片
