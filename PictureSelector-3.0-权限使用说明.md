@@ -17,8 +17,10 @@ ofAudio模式或使用CameraX录视频(用于麦克风收集声音信息)需要�
 ```
 
 ```sh
-Android 12版本且(3.10.3版本)开启isAllFilesAccessOf11(true)，需要用到此权限跳转至系统设置界面
+Android 13版本适配，细化存储权限
 
-<uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+<uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+<uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
 ```
 
