@@ -9,14 +9,22 @@
 	.setExtendLoaderEngine(); 设置相册数据源加载引擎
 	.setLoaderFactoryEngine(); 设置自定义相册数据源加载器
 	.setCameraInterceptListener(); 拦截相机事件，实现自定义相机
+	.setRecordAudioInterceptListener(); 拦截录音事件，实现自定义录音组件
 	.setEditMediaInterceptListener(); 拦截资源编辑事件，实现自定义编辑
+	.setPermissionDeniedListener(); 自定义权限被拒处理回调
+	.setPermissionDescriptionListener(); 自定义权限描述说明
 	.setPermissionsInterceptListener(); 拦截相册权限处理事件，实现自定义权限
 	.setSelectLimitTipsListener(); 拦截选择限制事件，可实现自定义提示
+	.setInjectLayoutResourceListener(); 注入自定义布局回调
+	.setQueryFilterListener(); 自定义查询拦截条件
+	.setCustomLoadingListener(); 自定义loading样式
 	.setSelectFilterListener(); 拦截不支持的选择项
 	.setAttachViewLifecycle(); 监听选择器页面生命周期
 	.setGridItemSelectAnimListener(); 设置Item列表选中/取消动画
 	.setSelectAnimListener(); 设置选中Item动画
 	.setInjectActivityPreviewFragment(); 自定义外部预览
+	.setVideoThumbnailListener(); 自定义获取视频缩略图
+	.setAddBitmapWatermarkListener(); 自定义添加水印
 	.isCameraForegroundService(); 拍照时是否开启一个前台服务 
 	.setRequestedOrientation(); 设置屏幕旋转方向
 	.setSelectedData(); 相册已选数据
@@ -83,3 +91,4 @@
 	.isPageSyncAlbumCount(); 分页模式下设置过滤条件后是否同步专辑下资源的数量
 	.isAllFilesAccessOf11(); Android 11下未申请权限时，进入系统设置所有权限界面
 	.isFilterSizeDuration(); 过滤视频小于1秒和文件小于1kb
+	.isUseSystemVideoPlayer(); 使用系统播放器
